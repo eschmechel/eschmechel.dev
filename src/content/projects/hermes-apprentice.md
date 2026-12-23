@@ -20,7 +20,7 @@ images:
   - { src: '../../assets/projects/hermes-1.webp', alt: 'Apprentice demo script, with the training step simulated' }
   - { src: '../../assets/projects/hermes-2.webp', alt: 'Grafana latency panel by route' }
 verified: false
-source: HTN resume (2026-07) + dev.to writeup; rechecked by Claude against hermes-apprentice at d0027c3, 2026-12-23
+source: HTN resume (2026-07) + dev.to writeup; rechecked against hermes-apprentice at d0027c3, 2026-12-23
 ---
 
 A second learning loop for Hermes Agent: it spots patterns the agent keeps handling, fine-tunes a

@@ -17,7 +17,7 @@ images:
   - { src: '../../assets/projects/dataforall-hero.webp', alt: 'DataForAll landing page, "AI models that work for people"' }
   - { src: '../../assets/projects/dataforall-missions.webp', alt: 'Missions dashboard with contribution chart' }
 verified: false
-source: HTN resume (2026-07); rechecked by Claude against LMSAIH/htc2026 at e9e965c, 2026-12-23
+source: HTN resume (2026-07); rechecked against LMSAIH/htc2026 at e9e965c, 2026-12-23
 ---
 
 A platform where people pool and label open datasets, then train models on them with rented GPUs. I led the infrastructure.

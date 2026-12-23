@@ -13,7 +13,7 @@ highlights:
   - Self-hosted services including MCP servers and Obsidian sync
   - Self-hosted embedding, Whisper and Qwen models, used across personal projects and tools
 verified: false
-source: May 2026 resume (dropped from HTN resume) + interview D26 (no k3s currently); Qwen version left out by Claude so it can't go stale, 2026-12-23
+source: May 2026 resume (dropped from HTN resume) + interview D26 (no k3s currently); Qwen version left out so it can't go stale, 2026-12-23
 ---
 
 Where things get tried before they get trusted.

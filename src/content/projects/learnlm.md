@@ -18,7 +18,7 @@ images:
   - { src: '../../assets/projects/learnlm-tutors.webp', alt: 'Choosing a historical tutor for an SFU course' }
   - { src: '../../assets/projects/learnlm-courses.webp', alt: 'Browsing SFU courses' }
 verified: false
-source: HTN resume (2026-07); rechecked by Claude against LMSAIH/xhacks2026 at 97e2124, 2026-12-23
+source: HTN resume (2026-07); rechecked against LMSAIH/xhacks2026 at 97e2124, 2026-12-23
 ---
 
 An AI tutoring platform for SFU students, built at XHacks 2026. I built the RAG pipeline that grounds the tutors in real SFU course outlines from SFUCoursesAPI.

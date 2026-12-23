@@ -14,7 +14,7 @@ highlights:
   - Each case gets its own sandbox and a policy that allows a kick or a ban of up to 7 days. A permanent ban needs a person's approval
   - krampus-verify checks each sentence against four logs. Its tests tamper with a synthetic run in 13 ways and it rejects each one
 verified: false
-source: drafted by Claude from eschmechel/krampus at 2f391b6, 2026-12-22
+source: drafted from eschmechel/krampus at 2f391b6, 2026-12-22
 ---
 
 An agent that reviews flagged players for a game server's admins. It reads the evidence, writes a

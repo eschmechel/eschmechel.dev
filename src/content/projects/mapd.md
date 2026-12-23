@@ -20,7 +20,7 @@ images:
   - { src: '../../assets/projects/mapd-map.webp', alt: 'Mapping GUI: Vancouver development projects as points of interest' }
   - { src: '../../assets/projects/mapd-development.webp', alt: 'Detail view for a development project' }
 verified: false
-source: rechecked by Claude against LMSAIH/StormHacks2025 at d68ee5c, 2026-12-23; Devpost + LinkedIn posts (Elliott 2025-10-08, Axel 2025-10-07); results confirmed by user 2026-10-06
+source: rechecked against LMSAIH/StormHacks2025 at d68ee5c, 2026-12-23; Devpost + LinkedIn posts (Elliott 2025-10-08, Axel 2025-10-07); results confirmed by user 2026-10-06
 ---
 
 Urban development intelligence for Vancouver: open a permit, or drop a pin for a building of your

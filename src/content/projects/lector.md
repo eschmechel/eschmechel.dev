@@ -12,7 +12,7 @@ highlights:
   - Speech recognition and speech output both run locally on the CPU
   - Reopens the microphone when a Bluetooth headset reconnects, because the old stream keeps running and records silence
 verified: false
-source: drafted by Claude from eschmechel/lector at adc7334, 2026-12-22
+source: drafted from eschmechel/lector at adc7334, 2026-12-22
 ---
 
 Dictation and read-aloud for my laptop. Hold a key and speak, and the text is typed at the cursor.
