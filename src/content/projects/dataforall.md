@@ -11,13 +11,13 @@ links:
   - { label: repo, href: 'https://github.com/LMSAIH/htc2026' }
   - { label: devpost, href: 'https://devpost.com/software/data-for-all' }
 highlights:
-  - Scaled a distributed training backend to 4 Kubernetes replicas with secrets management, a container registry and multi-region load balancing; provisioned H100s via the Lambda Labs API
-  - Reclaimed idle GPU spend ($3.29/hr per H100) with worker lifecycle management — heartbeats, stale-instance detection and auto-cleanup
+  - Ran the FastAPI backend as 4 Kubernetes replicas behind a load balancer, and launched H100s through the Lambda Labs API, trying other regions when one is out of capacity
+  - A training job that sends no heartbeat for 5 minutes is marked failed, and the H100 rented for it ($3.29 USD/hr) is shut down
 images:
-  - { src: '../../assets/projects/dataforall-hero.webp', alt: 'DataForAll landing — "AI models that work for people"' }
+  - { src: '../../assets/projects/dataforall-hero.webp', alt: 'DataForAll landing page, "AI models that work for people"' }
   - { src: '../../assets/projects/dataforall-missions.webp', alt: 'Missions dashboard with contribution chart' }
-verified: true
-source: HTN resume (2026-07)
+verified: false
+source: HTN resume (2026-07); rechecked by Claude against LMSAIH/htc2026 at e9e965c, 2026-12-23
 ---
 
-A distributed GPU training platform, where I led the infrastructure. Crowdsourcing the ability to submit, annotate, and train on opensource datasets.
+A platform where people pool and label open datasets, then train models on them with rented GPUs. I led the infrastructure.

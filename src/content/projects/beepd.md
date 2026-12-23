@@ -8,16 +8,16 @@ status:
   - { text: 'Solo', tone: muted }
 tech: [TypeScript, Hono, Drizzle, D1, Leaflet]
 links:
-  - { label: repo, href: 'https://github.com/eschmechel/beepd' }
+  - { label: repo, href: 'https://github.com/eschmechel/JourneyHacks2026/tree/main' }
   - { label: devpost, href: 'https://devpost.com/software/beepd' }
 highlights:
-  - Solo-built in 12 hours — 6 Drizzle/D1 tables with indexed geospatial queries using the Haversine formula
-  - Device-secret auth, friend request flows, and location updates with automatic 24-hour expiry
+  - Solo-built in 12 hours. 6 Drizzle/D1 tables, with distance and bearing to each person worked out by the Haversine formula
+  - Device-secret auth, friend requests, and locations that stop showing after 24 hours
 images:
   - { src: '../../assets/projects/beepd-map.webp', alt: '"Everyone Nearby" radar map of Vancouver' }
   - { src: '../../assets/projects/beepd-friends.webp', alt: 'Friends list with request flow' }
-verified: true
-source: HTN resume (2026-07)
+verified: false
+source: HTN resume (2026-07); rechecked by Claude against JourneyHacks2026 main at f08766d, 2026-12-23
 ---
 
-A real-time proximity radar for finding friends nearby. A privacy-focused alternative to Snapchat map or Find My Iphone.
+A proximity radar for finding friends nearby. A privacy-focused alternative to Snap Map or Find My iPhone.
