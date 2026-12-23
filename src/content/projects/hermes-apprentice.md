@@ -12,16 +12,16 @@ links:
   - { label: writeup, href: '/blog/skills-are-prompts-heres-how-hermes-apprentice-turns-them-into-weights' }
   - { label: devpost, href: 'https://devpost.com/software/hermes-apprentice' }
 highlights:
-  - Cut recurring agent inference from multi-second upstream API calls to ~38 ms p50 local latency by distilling matured task patterns into 18 MB QLoRA specialists served on vLLM
-  - Gated every specialist behind a held-out F1 test and a 5%→100% canary ramp that auto-demotes on agreement drop
-  - Automated pattern discovery from agent session logs with a Go observer, BGE-small ONNX embeddings and HDBSCAN clustering
+  - Fine-tunes a Qwen2.5-1.5B specialist (an 18 MB QLoRA adapter) for each task the agent keeps repeating, and serves it locally on vLLM
+  - A specialist has to beat the base model by 10 points on a held-out test, then starts on 5% of matching requests. It's pulled if its answers stop agreeing with the bigger model's
+  - Finds the repeats in agent session logs with a Go observer, BGE-small ONNX embeddings and cosine-similarity clustering
 images:
-  - { src: '../../assets/projects/hermes-p95.webp', alt: 'Grafana: specialist p95 4.77 ms vs upstream p95 47.0 ms' }
-  - { src: '../../assets/projects/hermes-1.webp', alt: 'Apprentice demo run: detect, build dataset, train, validate, promote' }
-  - { src: '../../assets/projects/hermes-2.webp', alt: 'Grafana latency panel: specialist p50 2.5 ms vs upstream' }
-verified: true
-source: HTN resume (2026-07) + dev.to writeup
+  - { src: '../../assets/projects/hermes-p95.webp', alt: 'Grafana panel comparing specialist and upstream latency' }
+  - { src: '../../assets/projects/hermes-1.webp', alt: 'Apprentice demo script, with the training step simulated' }
+  - { src: '../../assets/projects/hermes-2.webp', alt: 'Grafana latency panel by route' }
+verified: false
+source: HTN resume (2026-07) + dev.to writeup; rechecked against hermes-apprentice at d0027c3, 2026-12-23
 ---
 
 A second learning loop for Hermes Agent: it spots patterns the agent keeps handling, fine-tunes a
-small specialist on them, validates it against regression testing for continued learning, and routes future matches to a free local endpoint.
+small specialist on them, tests it, and routes future matches to a free local endpoint.
