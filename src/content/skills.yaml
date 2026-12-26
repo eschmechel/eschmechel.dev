@@ -11,7 +11,7 @@
   source: HTN resume
 - id: infra
   group: infrastructure
-  items: [Docker, Kubernetes, Proxmox, Firecracker microVMs, Cloudflare Workers / Pages / D1, GitHub Actions, Lambda Labs]
+  items: [Docker, Proxmox, Cloudflare Workers / Pages / D1, GitHub Actions, Lambda Labs]
   verified: true
   source: HTN resume
 - id: ml

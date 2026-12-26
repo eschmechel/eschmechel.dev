@@ -1,19 +1,18 @@
 ---
 name: homelab
 tier: featured
-order: 7
+order: 10
 when: ongoing
 status:
   - { text: 'Ongoing', tone: warn }
-tech: [Proxmox, Docker, Prometheus, Tailscale, Uptime Kuma, Arch, Ubuntu]
+tech: [Proxmox, Docker, Prometheus, Tailscale, Go, Uptime Kuma]
 links:
   - { label: 'live status in ~/', href: '/~' }
 highlights:
-  - Multi-VM Proxmox lab with VLAN isolation for infrastructure experimentation
-  - Self-hosted services including MCP servers and Obsidian sync
-  - Self-hosted embedding, Whisper and Qwen models, used across personal projects and tools
+  - Runs on Proxmox with VLANs. I wrote a Go service that publishes its status without hostnames or IP addresses
+  - Self-hosts MCP servers, Obsidian sync, and the embedding, Whisper and Qwen models my projects use
 verified: false
-source: May 2026 resume (dropped from HTN resume) + interview D26 (no k3s currently); Qwen version left out so it can't go stale, 2026-12-23
+source: general resume (2026-12-26); May 2026 resume + interview D26; status service checked in homelab-exporter/, 2026-12-26
 ---
 
 Where things get tried before they get trusted.
