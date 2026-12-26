@@ -35,3 +35,8 @@ AGENT_HOURLY_LIMIT = "20"     # model answers per IP per hour (cache hits are fr
 AGENT_DAILY_NEURONS = "9000"  # stays under the 10k/day free Workers AI allocation
 HOMELAB_STATUS_URL = "https://lab-status.eschmechel.dev/status"  # behind Cloudflare Access (service token)
 # Secrets (not here): npx wrangler secret put HOMELAB_ACCESS_CLIENT_ID / HOMELAB_ACCESS_CLIENT_SECRET
+
+# Branch previews (Workers Builds). Wrangler needs this block, and previews don't inherit production
+# settings. It's empty on purpose: preview URLs are public, so they get no Workers AI (billed), no
+# production KV and no homelab URL. The pages work; the agent and homelab panel say they're off.
+[previews]

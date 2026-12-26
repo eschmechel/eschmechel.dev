@@ -10,6 +10,8 @@ v1 lives on as the `v1-archive` branch (its old Pages project was deleted at lau
   branch `main`, build `npm run build`, deploy `npx wrangler deploy`, root `/`, `NODE_VERSION=22`.
 - Every push to `main` builds + deploys to eschmechel.dev (custom domains are `routes` in wrangler.toml).
 - Manual deploy from a checkout: `npm run build && npx wrangler deploy`.
+- Other branches get a preview. The `[previews]` block in wrangler.toml is empty on purpose, so the agent
+  and the homelab panel are off there. Preview URLs are public.
 - Verify any deployment: `node tests/remote.check.mjs https://eschmechel.dev` (spends no AI neurons).
 
 ## 2. Agent (/api/chat) — Phase 7
