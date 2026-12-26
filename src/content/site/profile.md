@@ -5,7 +5,7 @@ headline: Systems-focused builder — GPU training infra, self-training agents, 
 facts:
   - { icon: '</>', text: 'Building a universal post-secondary Discord bot' }
   - { icon: '⌘', text: 'VP @ Langara Computer Science Club' }
-  - { icon: '◇', text: 'CS @ Langara · grad May 2027' }
+  - { icon: '◇', text: 'CS @ Langara · grad Aug 2027' }
   - { icon: '⌖', text: 'Vancouver, BC' }
 socials:
   - { label: Email, href: 'mailto:elliottschmechel@gmail.com' }
