@@ -1,7 +1,7 @@
 ---
 name: heard
 tier: featured
-order: 1
+order: 3
 when: Oct 2026
 status:
   - { text: 'Hackathon · StormHacks 2026', tone: accent }

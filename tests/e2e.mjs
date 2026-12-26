@@ -184,13 +184,13 @@ await check('resume PDF link + project thumbnails present', async () => {
   expect((await fetch(BASE + href)).headers.get('content-type')?.includes('pdf'), 'pdf');
   await desktop.goto(BASE + '/projects');
   const thumbs = await desktop.$$eval('.thumb img', (imgs) => imgs.filter((i) => i.complete && i.naturalWidth > 0).length);
-  expect(thumbs === 14, `loaded thumbnails ${thumbs}`);
+  expect(thumbs === 12, `loaded thumbnails ${thumbs}`);
 });
 
 await check('thumbnail opens an in-page lightbox (no new tab, no navigation)', async () => {
   await desktop.goto(BASE + '/projects');
   const pagesBefore = desktop.context().pages().length;
-  await desktop.click('a[data-lightbox="hermes-apprentice"] >> nth=0');
+  await desktop.click('a[data-lightbox="learnlm"] >> nth=0');
   await desktop.waitForFunction(() => document.querySelector('#lightbox')?.open);
   await desktop.waitForFunction(() => {
     const i = document.querySelector('#lightbox-img');
@@ -432,7 +432,7 @@ await desktop.waitForTimeout(400);
 await desktop.screenshot({ path: `${OUT}/desktop-1440-post.png` });
 
 await desktop.goto(BASE + '/projects');
-await desktop.click('a[data-lightbox="hermes-apprentice"] >> nth=1');
+await desktop.click('a[data-lightbox="learnlm"] >> nth=1');
 await desktop.waitForFunction(() => document.querySelector('#lightbox-img')?.naturalWidth > 0);
 await desktop.screenshot({ path: `${OUT}/desktop-1440-lightbox.png` });
 await desktop.keyboard.press('Escape');

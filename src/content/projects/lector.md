@@ -1,7 +1,7 @@
 ---
 name: lector
 tier: featured
-order: 9
+order: 11
 when: Jul to Aug 2026
 status:
   - { text: 'Arch + Hyprland', tone: muted }
@@ -10,10 +10,10 @@ links:
   - { label: repo, href: 'https://github.com/eschmechel/lector' }
 highlights:
   - Speech recognition and speech output both run locally on the CPU
-  - Reopens the microphone when a Bluetooth headset reconnects, because the old stream keeps running and records silence
+  - Reopens the microphone when a Bluetooth headset reconnects
 verified: false
 source: drafted from eschmechel/lector at adc7334, 2026-12-22
 ---
 
-Dictation and read-aloud for my laptop. Hold a key and speak, and the text is typed at the cursor.
-Another key reads highlighted text aloud.
+Dictation and read-aloud for my laptop. Hold one key to speak and have it typed, or press another to hear
+highlighted text.

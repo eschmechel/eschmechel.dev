@@ -1,7 +1,7 @@
 ---
 name: beepd
 tier: featured
-order: 5
+order: 7
 when: Jan 2026
 status:
   - { text: 'Lone Wanderer Award · JourneyHacks 2026', tone: win }
@@ -11,7 +11,7 @@ links:
   - { label: repo, href: 'https://github.com/eschmechel/JourneyHacks2026/tree/main' }
   - { label: devpost, href: 'https://devpost.com/software/beepd' }
 highlights:
-  - Solo-built in 12 hours. 6 Drizzle/D1 tables, with distance and bearing to each person worked out by the Haversine formula
+  - Solo-built in 12 hours. 6 Drizzle/D1 tables, with distances worked out by the Haversine formula
   - Device-secret auth, friend requests, and locations that stop showing after 24 hours
 images:
   - { src: '../../assets/projects/beepd-map.webp', alt: '"Everyone Nearby" radar map of Vancouver' }
